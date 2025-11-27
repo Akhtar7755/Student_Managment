@@ -171,5 +171,9 @@ def delete_student():
     except Exception as e:
         print("Error deleting student:", e)
 
+def add(a,b):
+    c = a+b
+    print(c)
+
 if __name__ == "__main__":
     main()
